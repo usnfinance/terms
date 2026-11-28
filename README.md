@@ -18,4 +18,4 @@ Email: [usnfinance@gmail.com](mailto:usnfinance@gmail.com)
 
 ---
 
-**Дата / Дата / Date:** 06.11.2026
+**Дата / Дата / Date:** 28.11.2026

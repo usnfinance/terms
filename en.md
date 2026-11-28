@@ -1,10 +1,11 @@
 # USN Finance Terms of Use
 
-**Effective date:** 06.11.2026
+**Effective date:** 06.11.2026  
+**Last updated:** 28.11.2026
 
-The current version of these Terms is always available at: [https://usnfinance.github.io/terms/en.html](https://usnfinance.github.io/terms/en.html)
+The current version of these Terms is always available at: [https://usnfinance.com/terms/en.html](https://usnfinance.com/terms/en.html)
 
-Other languages: [Українська](https://usnfinance.github.io/terms/ua.html) · [Русский](https://usnfinance.github.io/terms/ru.html)
+Other languages: [Українська](https://usnfinance.com/terms/ua.html) · [Русский](https://usnfinance.com/terms/ru.html)
 
 ## 1. What this app is
 
@@ -18,7 +19,7 @@ The app is for people aged 18 and over.
 
 ## 2. Agreement
 
-When you install the app, sign in, or pay, you accept these Terms and the [Privacy Policy](https://usnfinance.github.io/privacy-policy/).
+When you install the app, sign in, or pay, you accept these Terms and the [Privacy Policy](https://usnfinance.com/privacy-policy/).
 
 If these Terms do not suit you, do not use the app.
 
@@ -62,6 +63,8 @@ After you cancel, access stays until the end of the period you already paid for.
 
 Receipt recognition and other AI features spend AI Tokens.
 
+When you start recognition, the photo or text is sent to OpenAI. The feature cannot work without that. We do not save the photo or text.
+
 Tokens are charged for a completed request. If the result is shown in the app, the tokens are already spent, even when the result is inaccurate or does not suit you. Check the result before you save it. A request that ends in an error and returns no result is not charged.
 
 Packs: 1000, 2000, and 3000. This is an in-app balance, not money and not a gift card. You cannot give tokens to another person, and you cannot exchange them back with us. Bonus tokens may be added without a purchase.
@@ -90,7 +93,7 @@ When an account is deleted, every group owned by that person is deleted, along w
 
 Deleted data cannot be restored.
 
-More information is in the [Privacy Policy](https://usnfinance.github.io/privacy-policy/).
+More information is in the [Privacy Policy](https://usnfinance.com/privacy-policy/).
 
 ## 9. What you must not do
 
