@@ -1,7 +1,7 @@
 # USN Finance Terms of Use
 
 **Effective date:** 06.11.2026  
-**Last updated:** 28.11.2026
+**Last updated:** 25.12.2026
 
 The current version of these Terms is always available at: [https://usnfinance.com/terms/en.html](https://usnfinance.com/terms/en.html)
 
@@ -119,4 +119,4 @@ The law of Ukraine applies to these Terms. If you are a consumer in another coun
 
 **FOP Nynko Serhii Fedorovych**  
 Registered address: 17d Chervonoi Kalyny St., apt. 60, Kyiv, 02225, Ukraine  
-Email: **usnfinance@gmail.com**
+Email: **support@usnfinance.com**

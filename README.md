@@ -4,7 +4,7 @@
 
 Мобільний додаток **USN Finance** для особистого та сімейного фінансового обліку.
 
-Email: [usnfinance@gmail.com](mailto:usnfinance@gmail.com)
+Email: [support@usnfinance.com](mailto:support@usnfinance.com)
 
 ---
 
@@ -18,4 +18,4 @@ Email: [usnfinance@gmail.com](mailto:usnfinance@gmail.com)
 
 ---
 
-**Дата / Дата / Date:** 28.11.2026
+**Дата / Дата / Date:** 25.12.2026
